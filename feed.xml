@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>栖云小筑</title>
+    <link>https://royanddyy.github.io/</link>
+    <atom:link href="https://royanddyy.github.io/feed.xml" rel="self" type="application/rss+xml"/>
+    <description>半窗松影，一榻茶烟。云栖的个人文集。</description>
+    <language>zh-CN</language>
+    <lastBuildDate>Tue, 08 Dec 2026 09:00:00 +0800</lastBuildDate>
+    <generator>栖云小筑 · 手工静态站</generator>
+    <item>
+      <title>大雪</title>
+      <link>https://royanddyy.github.io/essays/daxue.html</link>
+      <guid isPermaLink="true">https://royanddyy.github.io/essays/daxue.html</guid>
+      <pubDate>Mon, 07 Dec 2026 08:00:00 +0800</pubDate>
+      <category>岁时</category>
+      <description>大雪之日，天地收声。炉上水初沸，窗外的梅还没有开，然香气已在心里先到了。</description>
+    </item>
+    <item>
+      <title>灯下</title>
+      <link>https://royanddyy.github.io/essays/dengxia.html</link>
+      <guid isPermaLink="true">https://royanddyy.github.io/essays/dengxia.html</guid>
+      <pubDate>Mon, 30 Nov 2026 08:00:00 +0800</pubDate>
+      <category>随笔</category>
+      <description>夜是一口深井，灯是井底的一点火。人坐在灯下，才听得见自己翻书的声音。</description>
+    </item>
+    <item>
+      <title>听雨</title>
+      <link>https://royanddyy.github.io/essays/tingyu.html</link>
+      <guid isPermaLink="true">https://royanddyy.github.io/essays/tingyu.html</guid>
+      <pubDate>Wed, 18 Nov 2026 08:00:00 +0800</pubDate>
+      <category>随笔</category>
+      <description>雨从黄昏开始下，落在瓦上，像谁在翻一本旧书。翻着翻着，就把人翻回了从前。</description>
+    </item>
+    <item>
+      <title>煮茶帖</title>
+      <link>https://royanddyy.github.io/essays/zhucha.html</link>
+      <guid isPermaLink="true">https://royanddyy.github.io/essays/zhucha.html</guid>
+      <pubDate>Thu, 12 Nov 2026 08:00:00 +0800</pubDate>
+      <category>茶事</category>
+      <description>水要活，火要缓，心要空。煮茶没有大事，不过是在一壶水的时间里，把自己还给自己。</description>
+    </item>
+    <item>
+      <title>山中记</title>
+      <link>https://royanddyy.github.io/essays/shanzhong.html</link>
+      <guid isPermaLink="true">https://royanddyy.github.io/essays/shanzhong.html</guid>
+      <pubDate>Mon, 26 Oct 2026 08:00:00 +0800</pubDate>
+      <category>山水</category>
+      <description>山不说话，只用风答人。走到半山，忽然明白，许多问题不必有答案，走着走着就轻了。</description>
+    </item>
+    <item>
+      <title>旧巷</title>
+      <link>https://royanddyy.github.io/essays/jiuxiang.html</link>
+      <guid isPermaLink="true">https://royanddyy.github.io/essays/jiuxiang.html</guid>
+      <pubDate>Mon, 14 Sep 2026 08:00:00 +0800</pubDate>
+      <category>旧事</category>
+      <description>巷子很窄，窄得只容得下从前。青石板上还有雨，裁缝铺的灯已经亮了三十年了。</description>
+    </item>
+  </channel>
+</rss>

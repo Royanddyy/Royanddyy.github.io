@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://royanddyy.github.io/sitemap.xml
