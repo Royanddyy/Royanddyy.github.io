@@ -4,6 +4,8 @@
 
 **线上地址**：<https://royanddyy.github.io/>
 
+已发布至 [`Royanddyy/Royanddyy.github.io`](https://github.com/Royanddyy/Royanddyy.github.io)，由 GitHub Pages 从 `main` 分支根目录自动构建。
+
 ## 本地预览
 
 ```powershell
@@ -47,15 +49,13 @@ robots.txt          爬虫说明
 - 响应式布局，支持键盘与减少动态偏好
 - 无广告、无统计、无外部依赖
 
-## 部署
+## 更新
 
-仓库 `Royanddyy/Royanddyy.github.io`，`main` 分支根目录，由 GitHub Pages 发布。
+仓库 `Royanddyy/Royanddyy.github.io`，`main` 分支根目录，由 GitHub Pages 自动构建。
 
-```powershell
-git add .
-git commit -m "栖云小筑：初版"
-git push
-```
+- 少量修改：直接在 GitHub 网页打开对应文件，编辑并提交，约一分钟后自动更新。
+- 本地修改：配置好 Git 凭据后 `git add . && git commit -m "更新" && git push`。
+- 新增文章后，记得同步更新 `archive.html`、`feed.xml` 与 `sitemap.xml`。
 
 ## 版权
 
